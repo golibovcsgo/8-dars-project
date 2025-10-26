@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register for Course</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #001f3f, #004080);
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      color: white;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .form-container {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 40px;
+      border-radius: 15px;
+      width: 400px;
+      max-width: 100%;
+      box-shadow: 0 0 20px rgba(0, 128, 255, 0.5);
+    }
+
+    h1 {
+      text-align: center;
+      color: #4da6ff;
+      text-shadow: 0 0 10px #003366;
+      margin-bottom: 25px;
+      font-size: 1.8rem;
+    }
+
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      color: #a8cfff;
+      font-weight: 500;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #4da6ff;
+      border-radius: 5px;
+      background-color: #001a33;
+      color: white;
+      transition: 0.3s;
+      font-size: 15px;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: #66b3ff;
+      box-shadow: 0 0 10px #66b3ff;
+    }
+
+    .checkbox-group,
+    .radio-group {
+      margin: 10px 0;
+    }
+
+    .checkbox-group label,
+    .radio-group label {
+      display: block;
+      margin-bottom: 5px;
+      cursor: pointer;
+    }
+
+    textarea {
+      resize: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #0066cc;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      margin-top: 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #3399ff;
+      box-shadow: 0 0 10px #4da6ff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h1>Register for Course</h1>
+
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Input your name">
+
+      <label for="surname">Surname</label>
+      <input type="text" id="surname" placeholder="Input your surname">
+
+      <label for="birthday">Birthday</label>
+      <input type="date" id="birthday">
+
+      <label>Which course are you interested in?</label>
+      <div class="checkbox-group">
+        <label><input type="checkbox"> Front end</label>
+        <label><input type="checkbox"> Back end</label>
+        <label><input type="checkbox"> Business</label>
+        <label><input type="checkbox"> Data analytic</label>
+      </div>
+
+      <label for="region">Select your region</label>
+      <select id="region">
+        <option>Samarkand</option>
+        <option>Bukhara</option>
+        <option>Surxondaryo</option>
+      </select> 
+
+      <label>Did you study before in IT?</label>
+      <div class="radio-group">
+        <label><input type="radio" name="study"> Yes</label>
+        <label><input type="radio" name="study"> No</label>
+        <label><input type="radio" name="study"> I am studying</label>
+      </div>
+
+      <label for="desc">Describe yourself</label>
+      <textarea id="desc" rows="4" placeholder="At least 10 sentences"></textarea>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+</body>
+</html>

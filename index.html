@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>8-dars</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0a0f24, #11193a);
+      color: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    #intro {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    #intro video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+
+
+    #intro::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(10, 15, 36, 0.7);
+      z-index: 1;
+    }
+
+    #intro h1,
+    #intro p,
+    #intro button {
+      position: relative;
+      z-index: 2;
+    }
+
+    #intro h1 {
+      font-size: 2rem;
+      margin-bottom: 25px;
+      letter-spacing: 1px;
+      color: #7fffdf;
+      text-shadow: 0 0 10px rgba(127, 255, 223, 0.6);
+    }
+
+    #intro p {
+      font-size: 1.1rem;
+      color: #cfd3ff;
+      margin-bottom: 35px;
+    }
+
+    #intro button {
+      background-color: #00c7b7;
+      color: #0a0f24;
+      border: none;
+      padding: 15px 35px;
+      border-radius: 50px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.4);
+    }
+
+    #intro button:hover {
+      background-color: #04e1d0;
+      box-shadow: 0 0 30px rgba(0, 255, 255, 0.7);
+      transform: scale(1.05);
+    }
+
+    .wrapper,
+    .lorem {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      padding: 80px 10%;
+    }
+
+    .wrapper {
+      background: linear-gradient(145deg, #101c3a, #0c1328);
+      box-shadow: inset 0 0 20px rgba(0, 255, 255, 0.15);
+    }
+
+    .lorem {
+      flex-direction: row-reverse;
+      background: linear-gradient(135deg, #0c1328, #142446);
+      box-shadow: inset 0 0 20px rgba(0, 255, 255, 0.15);
+    }
+
+    .text {
+      flex: 1;
+    }
+
+    .text h1 {
+      font-size: 1.8rem;
+      margin-bottom: 25px;
+      color: #59d2ff;
+      text-shadow: 0 0 15px rgba(89, 210, 255, 0.5);
+    }
+
+    .lorem .text h1 {
+      color: #2effb3;
+      text-shadow: 0 0 15px rgba(46, 255, 179, 0.5);
+    }
+
+    .text p {
+      color: #d4e9ff;
+      line-height: 1.8;
+      font-size: 1rem;
+    }
+
+    .lorem .text p {
+      color: #d9fff4;
+    }
+
+    .wrapper img,
+    .lorem img {
+      width: 45%;
+      border-radius: 15px;
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.25);
+      transition: 0.4s;
+    }
+
+    .wrapper img:hover,
+    .lorem img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 40px rgba(0, 255, 255, 0.5);
+    }
+
+    @media (max-width: 900px) {
+
+      .wrapper,
+      .lorem {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .wrapper img,
+      .lorem img {
+        width: 90%;
+      }
+
+      .text h1 {
+        font-size: 1.5rem;
+      }
+
+      #intro h1 {
+        font-size: 1.6rem;
+      }
+
+      #intro p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="intro">
+    <video src="/images/madrid.mp4" autoplay muted loop></video>
+
+    <h1>WELCOME TO THE OFFICIAL WEBSITE OF REAL MADRID </h1>
+    <p>REAL MADRID IS CONSIDERED THE ROYAL CLUB OF SPAIN. <br> ITS MAIN STADIUM IS SANTIAGO BERNABEU.</p>
+    <a href="./register.html"><button>HALA MADRID</button></a>
+  </div>
+
+
+  <div class="wrapper">
+    <div class="text">
+      <h1>Class name Lorem ipsum donec varius ?</h1>
+      <p>ID name Lorem ipsum dolor sit amet consectetur. Vitae consequat id dignissim pretium quam egestas. Gravida
+        varius sed in fermentum nulla eu. Velit erat faucibus proin aliquet elit egestas eget. Lorem aliquet eget
+        aliquet ullamcorper facilisi pellentesque quis tristique. Tortor sed arcu pellentesque sagittis id.
+        Vitae enim id diam nulla mauris turpis id eget nisl. Adipiscing gravida leo a faucibus adipiscing. Enim
+        elementum fermentum ipsum vitae volutpat. Sed nibh donec amet bibendum commodo quam. Scelerisque eget aliquam
+        arcu mauris justo leo vitae consectetur amet. Volutpat egestas sed sem.</p>
+    </div>
+    <img src="/images/rma.jpg" alt="realmadrid">
+  </div>
+
+  <div class="lorem">
+    <div class="text">
+      <h1>Class name Lorem ipsum donec varius ?</h1>
+      <p>ID name Lorem ipsum dolor sit amet consectetur. Vitae consequat id dignissim pretium quam egestas. Gravida
+        varius sed in fermentum nulla eu. Velit erat faucibus proin aliquet elit egestas eget. Lorem aliquet eget
+        aliquet ullamcorper facilisi pellentesque quis tristique. Tortor sed arcu pellentesque sagittis id.
+        Vitae enim id diam nulla mauris turpis id eget nisl. Adipiscing gravida leo a faucibus adipiscing. Enim
+        elementum fermentum ipsum vitae volutpat. Sed nibh donec amet bibendum commodo quam. Scelerisque eget aliquam
+        arcu mauris justo leo vitae consectetur amet. Volutpat egestas sed sem.</p>
+    </div>
+    <img src="/images/mbappe.jpg" alt="mbappe">
+  </div>
+
+</body>
+
+</html>
